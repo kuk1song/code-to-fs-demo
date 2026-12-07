@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>需求基线 · 演示</title>
+<meta name="description" content="AI 读代码写出 PRD,定为基线;代码每更新一版,自动指出哪几条规则变了,由产品逐条确认。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='7' fill='%23121211'/%3E%3Cpath d='M7 8h10M7 12h6M7 16.5h10' stroke='%23fff' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E">
+<style>
+:root{--bg:#FAFAF8;--card:#FFF;--soft:#F3F2EE;--line:#E7E5DF;--ink:#121211;--mut:#6D6C67;--faint:#A19F99;--acc:#0F766E;
+  --f:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Segoe UI",system-ui,sans-serif;color-scheme:light}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:15px/1.65 var(--f);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--ink);outline-offset:3px;border-radius:8px}
+.bar{display:flex;align-items:center;gap:12px;height:64px;padding:0 28px}
+.brand{display:flex;align-items:center;gap:9px;font-weight:650;font-size:14px}
+.brand svg{width:22px;height:22px}
+.tag{font-size:12.5px;color:var(--mut);border:1px solid var(--line);border-radius:999px;padding:2px 10px}
+main{max-width:1240px;margin:0 auto;padding:6vh 28px 72px}
+h1{font-size:clamp(30px,4.4vw,46px);letter-spacing:-.03em;line-height:1.15;margin:0 0 12px;font-weight:650}
+.lead{font-size:16.5px;color:var(--mut);margin:0 0 40px;max-width:720px}
+.sec{font-size:13px;font-weight:600;color:var(--mut);margin:0 0 14px;letter-spacing:.02em}
+.nvs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.nv{display:flex;flex-direction:column;text-decoration:none;background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden;transition:transform .2s,box-shadow .2s,border-color .2s}
+.nv:hover{transform:translateY(-3px);border-color:#CFCDC6;box-shadow:0 22px 50px -24px rgba(18,18,17,.3)}
+.nv .im{aspect-ratio:16/10;background:var(--soft);overflow:hidden;border-bottom:1px solid var(--line)}
+.nv img{display:block;width:100%;height:100%;object-fit:cover;object-position:top left}
+.nv .b{padding:18px 20px 20px;display:flex;flex-direction:column;gap:6px;flex:1}
+.nv .h{display:flex;align-items:baseline;gap:10px}
+.nv .h b{font-size:21px;letter-spacing:-.01em}
+.nv .h span{font-size:12.5px;color:var(--mut)}
+.nv p{margin:0;color:var(--mut);font-size:14.5px}
+.nv .go{margin-top:auto;padding-top:10px;font-size:13px;font-weight:600}
+.same{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:28px 0 0;padding:0}
+.same li{font-size:13px;color:var(--mut);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:5px 13px}
+.same li:first-child{background:none;border-color:transparent;padding-left:0;color:var(--ink);font-weight:600}
+.src{margin-top:40px;border-top:1px solid var(--line);padding-top:16px;font-size:12.5px;color:var(--faint)}
+.src a{color:var(--mut);text-underline-offset:3px}
+@media (max-width:900px){.nvs{grid-template-columns:1fr}main{padding:24px 16px 56px}.bar{padding:0 16px}}
+</style>
+</head>
+<body>
+<header class="bar"><div class="brand"><svg viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="7" fill="currentColor"/><path d="M7 8h10M7 12h6M7 16.5h10" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg>需求基线</div><span class="tag">演示 · mall 订单模块</span></header>
+<main>
+  <h1>代码改了,PRD 自己指出哪几条变了</h1>
+  <p class="lead">AI 读代码写出 PRD,确认后定为基线。之后代码每更新一版,自动找出受影响的规则;说法变了的,由产品逐条确认是 bug 还是改文档。</p>
+  <h2 class="sec">三种界面,功能相同,任选一种体验</h2>
+  <div class="nvs">
+    <a class="nv" href="focus.html"><div class="im"><img src="shots/focus.png" alt="极简界面截图"></div><div class="b"><div class="h"><b>极简</b><span>一步一屏</span></div><p>6 步走完:选代码、选模型、生成 PRD、定基线、比对新版本、逐条确认。</p><span class="go">打开 →</span></div></a>
+    <a class="nv" href="console.html"><div class="im"><img src="shots/console.png" alt="工作台界面截图"></div><div class="b"><div class="h"><b>工作台</b><span>团队协作</span></div><p>概览、版本、PRD、代码与模型;产品、开发、测试各看各的待办;⌘K 提问。</p><span class="go">打开 →</span></div></a>
+    <a class="nv" href="chat.html"><div class="im"><img src="shots/chat.png" alt="对话界面截图"></div><div class="b"><div class="h"><b>对话</b><span>一句话开始</span></div><p>生成、比对、确认都在对话里完成,也可以直接问某条规则现在怎么定的。</p><span class="go">打开 →</span></div></a>
+  </div>
+  <ul class="same"><li>都支持</li><li>接入模型:各家接口或自部署</li><li>逐句标出改了哪几个字</li><li>两版代码并排对照</li><li>下载新基线和修订记录</li></ul>
+  <p class="src">演示数据是开源商城 mall 的 4 个真实提交(2026-03-06 至 09-15);结果是预先运行的回放,操作记录只保存在本机浏览器。逐条核对的过程见 <a href="../index.html">mall 订单模块实测报告</a>。</p>
+</main>
+</body>
+</html>
